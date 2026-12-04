@@ -10,7 +10,7 @@ root.configure(bg="#1E1E2E")
 
 title = tk.Label(
     root,
-    text="HELLO WORLD!",
+    text="HELLO WORLD NG!",
     font=("Arial", 28, "bold"),
     fg="#89B4FA",
     bg="#1E1E2E"
@@ -19,7 +19,7 @@ title.pack(pady=40)
 
 subtitle = tk.Label(
     root,
-    text="Welcome to Python Programming 🚀",
+    text="Welcome to Python my Programming 🚀",
     font=("Arial", 11),
     fg="white",
     bg="#1E1E2E"
@@ -29,7 +29,7 @@ subtitle.pack(pady=5)
 def say_hello():
     messagebox.showinfo(
         "Python Says",
-        "Hello World! Keep Coding 🔥"
+        "Hello World! Keep Coding for me🔥"
     )
 
 button = tk.Button(
