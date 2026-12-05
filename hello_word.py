@@ -20,7 +20,7 @@ title.pack(pady=40)
 subtitle = tk.Label(
     root,
     text="Welcome to Python my Programming 🚀",
-    font=("Arial", 11),
+    font=("Calibri", 14),
     fg="white",
     bg="#1E1E2E"
 )
